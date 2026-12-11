@@ -1,0 +1,8 @@
+name = "ptpointszima"
+main = "src/index.js"
+compatibility_date = "2026-12-11"
+workers_dev = true
+
+[[kv_namespaces]]
+binding = "STORE"
+id = "c59c9ae302ef4da8b475aca70422516f"
